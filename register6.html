@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Навчальний портал</title>
+</head>
+<body>
+<header>
+    <h1>Реєстрація</h1>
+    <nav>
+        <a href="index6.html">Головна</a> |
+        <a href="about6.html">Про портал</a> |
+        <a href="schedule6.html">Розклад</a> |
+        <a href="feedback6.html">Відгуки</a> |
+        <a href="contacts6.html">Контакти</a>
+    </nav>
+</header>
+<main>
+    <form>
+        <fieldset>
+            <legend>Форма реєстрації</legend>
+            <label for="username">Ім'я користувача:</label>
+            <input type="text" id="username" name="username" required><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required><br>
+            <p>Стать:</p> 
+            <label><input type="radio" name="gender" value="male">Чоловіча</label>
+            <label><input type="radio" name="gender" value="female">Жіноча</label><br>
+            <p>Курси:</p>
+            <label><input type="checkbox" name="course1">Математика</label><br>
+            <label><input type="checkbox" name="course2">Фізика</label><br>
+            <label><input type="checkbox" name="course3">Хімія</label><br>
+            <label>Форма навчання:
+                <select>
+                    <option>Онлайн</option>
+                    <option>Офлайн</option>
+                </select>
+            </label><br>
+            <label>Додаткова інформація:
+                <textarea rows="4" cols="40"></textarea>
+            </label><br>
+            <input type="submit" value="Зареєструватися">
+        </fieldset>
+    </form>
+</main>
+<footer>
+    <p>2024 Навчальний портал</p>
+</footer>
+</body>
+</html>
